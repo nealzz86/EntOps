@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>企业运维工具 EntOps（Rust 版）</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">运</div>
+        <div>
+          <div class="title">企业运维工具 <span class="badge-rust">Rust · Tauri</span></div>
+          <div class="subtitle" id="subtitle">本机概况加载中…</div>
+        </div>
+      </div>
+      <div class="top-actions">
+        <span class="status-pill" id="adminPill">权限检测中…</span>
+        <button class="btn ghost" id="btnExport">导出所选配置</button>
+        <button class="btn ghost" id="btnImport">导入配置</button>
+        <input type="file" id="fileImport" accept=".json,application/json" hidden />
+      </div>
+    </header>
+
+    <div class="progress-wrap" id="progressWrap" hidden>
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+      <div class="progress-text" id="progressText"></div>
+    </div>
+
+    <div class="layout">
+      <nav class="sidebar" id="sidebar"></nav>
+      <main class="content" id="content"></main>
+    </div>
+
+    <section class="logdrawer" id="logDrawer">
+      <div class="loghead">
+        <span>运行日志</span>
+        <div class="loghead-actions">
+          <button class="btn tiny ghost" id="btnClearLogs">清空</button>
+          <button class="btn tiny ghost" id="btnToggleLogs">收起</button>
+        </div>
+      </div>
+      <div class="logbody" id="logBody"></div>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

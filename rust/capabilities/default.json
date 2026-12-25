@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "EntOps 主窗口默认权限：仅使用核心事件与窗口能力，业务操作全部走 Rust 侧命令。",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}
